@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Weather App</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <section>
+            <!-- Colonne gauche -->
+            <div id="left_column">
+                <!-- Main -->
+                <div id="main">
+                    <div id="inputs">
+                        <input id="city_to_search" type="text" placeholder="Enter your city">
+                        <input id="button_search" type="submit" value="Search">
+                        <div id="status"></div> <!-- Pour loading et erreurs -->
+                    </div>
+                    <div id="actual">
+                        <div id="city_and_date">
+                            <p id="city"></p>
+                            <p id="actual_date"></p>
+                        </div>
+                        <p id="actual_temp"></p>
+                        <img id="actual_icon" src="">
+                    </div>
+                </div>
+
+                <!-- Actual forecast (3h) -->
+                <div id="actual_forecast">
+                    <div class="each_3_hour template">
+                        <p class="hour"></p>
+                        <img class="icon" src="">
+                        <p class="temp"></p>
+                    </div>
+                </div>
+
+                <!-- Air conditions -->
+                <div id="air_conditions">*
+                </div>
+            </div>
+
+            <!-- Colonne droite : 5-day forecast -->
+            <div id="day_5_forcast">
+                <h3>5-day forecast</h3>
+                <div class="each_day template">
+                    <p class="day"></p>
+                    <img class="icon" src="">
+                    <p class="state"></p>
+                    <p class="max"></p>
+                    <p class="min"></p>
+                </div>
+            </div>
+        </section>
+
+        <script src="script.js"></script>
+    </body>
+</html>
